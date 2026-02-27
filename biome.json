@@ -25,14 +25,10 @@
 	},
 	"css": {
 		"parser": {
-			"allowUnknownAtRules": true
+			"tailwindDirectives": true
 		},
 		"linter": {
-			"rules": {
-				"suspicious": {
-					"unknownAtRules": "off"
-				}
-			}
+			"enabled": true
 		}
 	},
 	"assist": {
