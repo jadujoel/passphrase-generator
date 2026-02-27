@@ -23,6 +23,18 @@
 			"quoteStyle": "double"
 		}
 	},
+	"css": {
+		"parser": {
+			"allowUnknownAtRules": true
+		},
+		"linter": {
+			"rules": {
+				"suspicious": {
+					"unknownAtRules": "off"
+				}
+			}
+		}
+	},
 	"assist": {
 		"enabled": true,
 		"actions": {
